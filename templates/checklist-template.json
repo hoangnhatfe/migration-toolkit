@@ -1,0 +1,45 @@
+{
+  "project": {
+    "name": "",
+    "source_path": "",
+    "target_backend_path": "",
+    "target_frontend_path": "",
+    "stack_profile": "",
+    "started_at": "",
+    "last_updated": ""
+  },
+  "modules": {
+    "EXAMPLE_MODULE": {
+      "status": "pending",
+      "complexity": "medium",
+      "dependency_order": 1,
+      "depends_on": [],
+      "tables": [],
+      "routes_count": 0,
+      "features": {
+        "EXAMPLE_FEATURE": {
+          "audited": false,
+          "specced": false,
+          "built_backend": false,
+          "built_frontend": false,
+          "tested": false,
+          "verified": false,
+          "notes": ""
+        }
+      }
+    }
+  },
+  "summary": {
+    "total_modules": 0,
+    "total_features": 0,
+    "audited": 0,
+    "specced": 0,
+    "built_backend": 0,
+    "built_frontend": 0,
+    "tested": 0,
+    "verified": 0,
+    "completion_pct": 0
+  },
+  "blockers": [],
+  "open_questions": []
+}
